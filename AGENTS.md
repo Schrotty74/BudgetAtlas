@@ -18,6 +18,10 @@ Vor jeder Projektarbeit zuerst `PROJECT_CONTEXT.md` und `NEXT_STEPS.md` lesen.
 - Keine Versionen, Buildnummern, Commits, Pushes, Tags, Releases oder Veröffentlichungen ohne ausdrücklichen Auftrag erstellen oder ändern.
 - Keine Regeln zur Vorbereitung oder Fortsetzung eines neuen Chats aufnehmen. Solche Anweisungen gehören ausschließlich in `CHAT_TEMPLATE.md` beziehungsweise in einen separaten Start-Prompt.
 
+## Prüfsummen für öffentliche Releases
+
+Falls ein freigegebenes Beta- oder Final-Release DMG- oder ZIP-Dateien enthält, veröffentliche genau eine `SHA256SUMS.txt` mit einer Zeile pro Download. Prüfe die Datei vor dem Upload. Erzeuge für lokale Builds keine Release-Prüfsummendatei.
+
 ## Datenschutzregel für das öffentliche Repository
 
 Dieses Repository und seine Git-Historie sind öffentlich. Jeder eingecheckte Inhalt muss deshalb ohne weitere Bereinigung öffentlich vertretbar sein.
